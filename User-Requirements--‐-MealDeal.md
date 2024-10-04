@@ -85,17 +85,16 @@ On the main page:
 * Under the header, address info field is displayed. 
 > > > On the address info field, address title, and address is displayed. On the right of the field, address icon is displayed.
 > > >* If user clicks on the address info field the field color turns to red for a second and a bottom page is opened. On the bottom page, Add new Address text with (+) icon is displayed at the too center. Under it, saved addresses are displayed with title and address in a list. The bottom page can be scrolled and minimized.
-> > >* If user clicks on the (+) icon, Add new address page is opened. 
+> > >* If user clicks on the (+) icon, 
+
+> > > >* ### Add new address page is opened. 
 > > > >Back button on top left and next to it, Add New Address title is displayed.
 > > > > Below Page title, Address title text field is displayed. Address text is a required field. 
-
 > > > > *Under address field, Şehir, ilçe ve mahalle fields are displayed. These fields are dropdown and only one selection is possible. These fields are required. 
 > > > > > > > * If user clicks on the field, dropdown list opens and user selects from the list. 
 > > > > > > > * When the page is first opened, field names are displayed on the area. After the selection, selected city/ilçe/mahalle is displayed. 
-
 > > > >* Below dropdown fields, Street text field is displayed. Field requirements. 
 (edit here) 
-
 > > > >* At the bottom of the address page, Create Address button in red is displayed. 
 > > > > > > > * If user enters all the required fields, button is activated and if user clicks the button, the address is saved and the main page with Add new Address bottom page is opened with the new address added to the list.
 > > > > > > > * If user misses any required field and clicks 'Create Address' button, error pop-up with 'Fill in the required fields.' text is displayed as centered.
