@@ -74,13 +74,21 @@ On top of the page, app header is displayed.
 On the main page:
 
 * At the top of the screen, app header and at the bottom, navigation bar is displayed. These fields are not scrollable (they are constant) 
+> > >* On navigation Bar:
+> > > > >1. Home Page
+> > > > >2. Search
+> > > > >3. Payments
+> > > > >4. Account
+
+> > >buttons are placed.
 
 * Under the header, address info field is displayed. 
 * Under the address info field, a slide/banner is displayed. 
-* Under the banner, at the center of the page, search field is displayed with what you are looking for text. The field has a red rounded outline. And at the right of the field red, search button icon is displayed. 
+* Under the banner, at the center of the page, search field is displayed with what you are looking for text. The field has a red rounded outline. And at the right of the field a red search button icon is displayed. 
 
-# Search:
-* User can search for the products they are looking for.
-* After the search is performed related items are listed from most relevant to least as default.
-* After search, user can filter and sort the products listed. 
-* Filters should be decided.
+> > >* ### Search:
+> > > > >* User can search for the products they are looking for.
+> > > > >* After the search is performed related items are listed from most relevant to least as default.
+> > > > >* After search, user can filter and sort the products listed. 
+> > >* ### Filters:
+> > > > > * should be decided.
