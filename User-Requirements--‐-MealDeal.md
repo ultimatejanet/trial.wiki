@@ -85,6 +85,9 @@ On the main page:
 * Under the header, address info field is displayed. 
 * Under the address info field, a slide/banner is displayed. 
 * Under the banner, at the center of the page, search field is displayed with what you are looking for text. The field has a red rounded outline. And at the right of the field a red search button icon is displayed. 
+> > > >* If user enters a value to search box and clicks search icon, search tab is opened.
+* Saved food menus are displayed with food images. (edit here, image or icon)
+> > >* 4 images are displayed on a row. If more than 4 menu is saved, menus >5 are displayed on the next row/line. (edit here)
 
 > > >* ### Search:
 > > > > >* User can search for the products they are looking for.
