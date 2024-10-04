@@ -156,11 +156,17 @@ Account page is accessed via navigation bar from the main menu.
 
 * At the top of the page, 'Accounts' title is displayed.
 
-* Below the title, Email and My Addresses fields are displayed. Each field has an edit sign on the right.
+* Below the title, Account Info, My Previous Orders and My Addresses fields are displayed. Each field has an edit sign on the right.
+> > >* If user clicks on the edit button on My Addresses, Address Page is opened. User can edit an existing address or add new address from the Address Page.
+> > >* If user clicks on the edit button on Account Info, Email Address and Password fields are displayed. Password field is editable and if user clicks on the edit, Password page is opened.
+> > >* If user clicks on the edit button on My Previous Orders, Orders placed are displayed.
+
+* *Dil ve Bildirim ayarları, Fırsatlar, Yardım Merkezi ve Kullanım Koşulları ve Politikası
+* *Cüzdan ve Favoriler (?)
 
 * At the bottom of the page, Log Out button in red is displayed.
 
-*Below Log Out button, navigation bar is displayed.
+* Below Log Out button, navigation bar is displayed.
 
 
 
